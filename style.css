@@ -1,0 +1,82 @@
+.first{
+    background-image: url(img/back\ one.jpg);
+    background-size: cover;
+    color: rgb(51, 50, 50);
+    width: 95%;
+    height: 425px;
+    margin: 0 auto;
+    padding: 10px;   
+}
+body{
+    background-color: black;
+}
+.one{
+    background-color: black;
+    width: 75%;
+    height: 470px;
+    padding: 10px;
+    margin: 0 auto;   
+}
+.best{
+    margin-top: 20%;
+    margin-left: 8%;
+    color: white;
+}
+.last{
+    margin-top: -40%;
+    margin-left:50%;
+    color: rgb(213, 211, 211);
+   font-size: 8px;
+   background-color: rgb(17, 17, 41);
+   padding: 1%;
+
+}
+li{
+    display: inline;
+    padding: 8px;
+}
+.hidy{
+    color: white;
+}
+.usy{
+    color: white;
+    margin-left: 3%;
+}
+.baby{
+    color:white;
+    margin-left: 3%;
+}
+.didy{
+    color: white;
+    margin-left: 3%;
+}
+.circle{
+    color: black;
+    border-radius: 50%;
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: -20%;
+    margin-left: 67%;   
+}
+.my{
+    width: 300px;
+    margin-top: -31%;
+    margin-left: 25%;
+}
+.mine{
+    margin-top: 25%;
+    color: rgb(33, 32, 32);
+    width: 30px;
+    margin-top: 1.4%;
+    margin-left:55% ;
+}
+.zee{
+    margin-left: 16%;
+    margin-top: -3.5%;
+}
